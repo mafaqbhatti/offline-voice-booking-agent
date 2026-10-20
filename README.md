@@ -1,4 +1,4 @@
-# Voice Booking Agent
+# Offline Voice Booking Agent
 
 A voice AI agent that takes a spoken request and turns it into a booked appointment.
 

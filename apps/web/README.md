@@ -1,6 +1,6 @@
-# Voice Booking Agent — Web
+# Offline Voice Booking Agent — Web
 
-React + Vite single-page app for the Voice Booking Agent. It provides the
+React + Vite single-page app for the Offline Voice Booking Agent. It provides the
 voice call UI, calendar booking, and document Q&A demos, and talks to the
 Fastify API in `apps/api` over REST and a WebSocket.
 
